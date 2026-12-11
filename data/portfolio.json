@@ -1,0 +1,131 @@
+{
+  "personalInfo": {
+    "fullName": "Sittie Aliyah P. Pandita",
+    "shortName": "SAP",
+    "title": "BSIT Student & Aspiring Web Developer",
+    "tagline": "Learning, creating, and building useful things with technology.",
+    "email": "panditaaliyah@gmail.com",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Sittie Aliyah P. Pandita",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
+    "about": {
+      "paragraphs": [
+        "Hi! I'm Sittie Aliyah Pandita, an Information Technology student with a passion for learning, creativity, and technology. I enjoy exploring new ideas, discovering how things work, and developing my skills in programming and web development. I am currently taking up Bachelor of Science in Information Technology at Caraga State University. I'm particularly interested in creating digital solutions that are both useful and meaningful. My goal is to continuously improve my knowledge, gain more experience in the IT field, and become a skilled IT professional who can use technology to make a positive impact. I believe that every challenge is an opportunity to learn, grow, and become better."
+      ]
+    }
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/ahleia",
+      "label": "ahleia"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sittie-aliyah-pandita-559810454/",
+      "label": "Sittie Aliyah Pandita"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/sittiealiyah.pandita",
+      "label": "Sittie Aliyah Pandita"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "GitHub Pages",
+        "Visual Studio Code"
+      ]
+    },
+    {
+      "category": "Personal Strengths",
+      "items": [
+        "Problem solving",
+        "Eagerness to learn",
+        "Creativity",
+        "Teamwork"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "level": "College",
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "year": "2024 - present",
+      "description": "Currently studying programming, web development, and other core IT subjects."
+    },
+    {
+      "level": "Senior High School",
+      "institution": "Agusan National High School",
+      "program": "Senior High School",
+      "year": "2022 - 2024",
+      "description": "Completed senior high school and built the foundation for my interest in technology."
+    },
+    {
+      "level": "Junior High School",
+      "institution": "Agusan National High School",
+      "program": "Junior High School",
+      "year": "2018 - 2022",
+      "description": "Completed junior high school education."
+    },
+    {
+      "level": "Elementary",
+      "institution": "Ong Yiu Central Elementary School",
+      "program": "Elementary Education",
+      "year": "2012 - 2018",
+      "description": "Completed elementary education."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Calculator",
+      "description": "A class project: a simple calculator that performs basic arithmetic operations.",
+      "image": "images/project1.jpeg",
+      "imageAlt": "Minimal illustration of a calculator with a display and a grid of keys",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "link": "https://github.com/ahleia/calculator"
+    },
+    {
+      "title": "Shopping Website",
+      "description": "A class project:  website that customer can add items to a cart and order.",
+      "image": "images/project2.jpeg",
+      "imageAlt": "Minimal illustration of a profile page with an avatar and lines of text",
+      "technologies": [
+        "HTML5",
+        "CSS3"
+      ],
+      "link": "https://github.com/ahleia/MuscleRushPH"
+    },
+    {
+      "title": "Student Record",
+      "description": "A class project: a student record page for organizing and viewing student information in a table.",
+      "image": "images/project3.jpeg",
+      "imageAlt": "Minimal illustration of a table listing student records",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "link": "https://github.com/ahleia/StudentRecord"
+    }
+  ]
+}
